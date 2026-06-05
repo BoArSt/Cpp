@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\Regex.4b\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{001A0A43-F2D3-4BA0-94AE-FF601BB50C0F}|Regex.4b.vcxproj|C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\Regex.4b\\Regex.4b.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{001A0A43-F2D3-4BA0-94AE-FF601BB50C0F}|Regex.4b.vcxproj|solutionrelative:Regex.4b.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Regex.4b.cpp",
+              "DocumentMoniker": "C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\Regex.4b\\Regex.4b.cpp",
+              "RelativeDocumentMoniker": "Regex.4b.cpp",
+              "ToolTip": "C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\Regex.4b\\Regex.4b.cpp",
+              "RelativeToolTip": "Regex.4b.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-09T08:26:28.506Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

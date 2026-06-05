@@ -1,0 +1,7 @@
+﻿  outprinting_image.cpp
+C:\Users\ciple\OneDrive\Рабочий стол\A&P Зачет\outprinting_image\outprinting_image.cpp(4,12): warning C4129: P: неизвестная escape-последовательность
+C:\Users\ciple\OneDrive\Рабочий стол\A&P Зачет\outprinting_image\outprinting_image.cpp(4,12): warning C4129: G: неизвестная escape-последовательность
+C:\Users\ciple\OneDrive\Рабочий стол\A&P Зачет\outprinting_image\outprinting_image.cpp(4,12): warning C4129: C: неизвестная escape-последовательность
+C:\Users\ciple\OneDrive\Рабочий стол\A&P Зачет\outprinting_image\outprinting_image.cpp(4,12): warning C4129: A: неизвестная escape-последовательность
+C:\Users\ciple\OneDrive\Рабочий стол\A&P Зачет\outprinting_image\outprinting_image.cpp(4,12): warning C4129: c: неизвестная escape-последовательность
+  outprinting_image.vcxproj -> C:\Users\ciple\OneDrive\Рабочий стол\A&P Зачет\outprinting_image\x64\Debug\outprinting_image.exe

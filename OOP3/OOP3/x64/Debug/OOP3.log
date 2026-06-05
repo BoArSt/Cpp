@@ -1,0 +1,3 @@
+﻿  OOP3.cpp
+C:\Users\ciple\OneDrive\Документы\Calculator Try 1\OOP3\OOP3.cpp(57,13): warning C4305: аргумент: усечение из "double" в "float"
+  OOP3.vcxproj -> C:\Users\ciple\OneDrive\Документы\Calculator Try 1\OOP3\x64\Debug\OOP3.exe

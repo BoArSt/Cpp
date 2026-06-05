@@ -1,0 +1,3 @@
+﻿  Cube.cpp
+C:\Users\ciple\OneDrive\Документы\A&P\Cube\Cube.cpp(47,13): warning C4305: аргумент: усечение из "double" в "float"
+  Cube.vcxproj -> C:\Users\ciple\OneDrive\Документы\A&P\Cube\x64\Debug\Cube.exe

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\fraction2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4154ED3D-F8B1-411D-A0C4-1D19C58322DB}|fraction2.vcxproj|C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\fraction2\\fraction2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{4154ED3D-F8B1-411D-A0C4-1D19C58322DB}|fraction2.vcxproj|solutionrelative:fraction2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "fraction2.cpp",
+              "DocumentMoniker": "C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\fraction2\\fraction2.cpp",
+              "RelativeDocumentMoniker": "fraction2.cpp",
+              "ToolTip": "C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\fraction2\\fraction2.cpp*",
+              "RelativeToolTip": "fraction2.cpp*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-03T09:29:36.233Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

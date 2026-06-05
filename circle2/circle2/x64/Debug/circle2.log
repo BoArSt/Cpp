@@ -1,0 +1,3 @@
+﻿  circle2.cpp
+C:\Users\ciple\OneDrive\Документы\A&P\circle2\circle2.cpp(24,26): warning C4305: инициализация: усечение из "double" в "float"
+  circle2.vcxproj -> C:\Users\ciple\OneDrive\Документы\A&P\circle2\x64\Debug\circle2.exe

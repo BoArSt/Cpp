@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\Ground\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79E2205A-293D-4508-89F0-AA4B4F80B9B1}|Ground.vcxproj|C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\Ground\\Ground.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{79E2205A-293D-4508-89F0-AA4B4F80B9B1}|Ground.vcxproj|solutionrelative:Ground.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ground.cpp",
+              "DocumentMoniker": "C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\Ground\\Ground.cpp",
+              "RelativeDocumentMoniker": "Ground.cpp",
+              "ToolTip": "C:\\Users\\ciple\\OneDrive\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u044B\\A\u0026P\\Ground\\Ground.cpp",
+              "RelativeToolTip": "Ground.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-04-15T06:08:18.465Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

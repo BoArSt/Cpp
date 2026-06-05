@@ -1,0 +1,26 @@
+{
+    "2024-12-01": [
+        {
+            "client_name": "Alice",
+            "service": "Haircut",
+            "price": 50
+        },
+        {
+            "client_name": "Bob",
+            "service": "Manicure",
+            "price": 30
+        },
+        {
+            "client_name": "Bob",
+            "service": "Haircut",
+            "price": 50
+        }
+    ],
+    "2024-12-02": [
+        {
+            "client_name": "Alice",
+            "service": "Massage",
+            "price": 70
+        }
+    ]
+}

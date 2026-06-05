@@ -1,0 +1,45 @@
+﻿#include <string>
+#include <iostream>
+using namespace std;
+
+class cube {
+public:
+    float getEdgeLength() { return edgeLength; };
+    string getColor() { return edgeColor; };
+    float getVolume() const;
+    void setEdgeLength(float edgeLength);
+    cube(const cube& obj);
+    cube(float l, string c);
+private:
+    float edgeLength = 1;
+    const string edgeColor = "red";
+};
+
+cube::cube(float l = 1.0, string c = "red") :edgeLength{ l }, edgeColor{ c } { }
+
+cube::cube(const cube& obj) { }
+
+float cube::getVolume() const {
+    return edgeLength * edgeLength * edgeLength;
+}
+void cube::setEdgeLength(float edgeLength) {
+    this->edgeLength = edgeLength;
+}
+
+int main() {
+    const cube myUnchangeCube;
+    cube myChangeCube;
+    cout << "Volume myUnchangeCube " << myUnchangeCube.getVolume() << endl;
+    cout << "Volume of myChangeCube " << myChangeCube.getVolume() << endl;
+    myChangeCube.setEdgeLength(3.0);
+    cout << "Volume of myChangeCube " << myChangeCube.getVolume() << endl;
+    cube A(5, "red");
+    cout << A.getVolume() << endl;
+    cube C(A);
+    C.setEdgeLength(1.8);
+    cout << C.getVolume() << " " << C.getColor() << endl;
+    cube c6(5.6, "orange"), c7;
+    cout << "EdgeLength=" << c6.getEdgeLength() << "Volume=" << c6.getVolume() << " Color=" << c6.getColor() << endl;
+    cout << "EdgeLength=" << c7.getEdgeLength() << "Volume=" << c7.getVolume() << " Color=" << c7.getColor();
+    return 0;
+}
